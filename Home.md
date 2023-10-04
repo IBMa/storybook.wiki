@@ -14,3 +14,7 @@
 * From code/: `yarn build @storybook/addon-a11y` (right arrow on the addon and then press enter)
 * From sandbox/react-webpack-18-ts: 
   * `yarn run storybook`
+
+or
+
+* From sandbox/react-webpack-18-ts: `pushd ../../code && yarn build @storybook/addon-a11y && popd && yarn run storybook`
