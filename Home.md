@@ -3,7 +3,7 @@
 * From root: `yarn task dev`
 * Choose react-webpack/18-ts
 * After built, Ctrl-c to exit and continue
-* From code/: `yarn build @storybook/addon-a11y` (right arrow on the addon and then press enter)
+* From code/: `yarn build addon-a11y`
 * From sandbox/react-webpack-18-ts: 
   * `yarn add ../../code/addons/a11y`
   * `yarn install`
@@ -11,10 +11,10 @@
   * `yarn run storybook`
 
 # For changes
-* From code/: `yarn build @storybook/addon-a11y` (right arrow on the addon and then press enter)
+* From code/: `yarn build addon-a11y` (right arrow on the addon and then press enter)
 * From sandbox/react-webpack-18-ts: 
   * `yarn run storybook`
 
 or
 
-* From sandbox/react-webpack-18-ts: `pushd ../../code && yarn build @storybook/addon-a11y && popd && yarn run storybook`
+* From sandbox/react-webpack-18-ts: `pushd ../../code && yarn build addon-a11y && popd && yarn run storybook`
