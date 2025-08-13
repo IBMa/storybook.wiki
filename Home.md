@@ -4,15 +4,15 @@
 * Choose react-webpack/18-ts
 * After built, Ctrl-c to exit and continue
 * From code/: `yarn build addon-a11y`
-* From sandbox/react-webpack-18-ts: 
+* From sandbox/html-vite-default-ts: 
   * `yarn add ../../code/addons/a11y`
   * `yarn install`
-  * Edit sandbox/react-webpack-18-ts/.storybook/main.ts and add `'@storybook/addon-a11y'` to the `addons` section
+  * Edit sandbox/html-vite-default-ts/.storybook/main.ts and add `'@storybook/addon-a11y'` to the `addons` section
   * `yarn run storybook`
 
 # For changes
 * From code/: `yarn build addon-a11y` (right arrow on the addon and then press enter)
-* From sandbox/react-webpack-18-ts: 
+* From sandbox/html-vite-default-ts: 
   * `yarn run storybook`
 
 or
