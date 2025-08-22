@@ -1,7 +1,7 @@
 # Setup test environment for @storybook/addon-a11y
 
 * From root: `yarn task dev`
-* Choose react-webpack/18-ts
+* Choose html-vite-default-ts
 * After built, Ctrl-c to exit and continue
 * From code/: `yarn build addon-a11y`
 * From sandbox/html-vite-default-ts: 
